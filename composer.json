@@ -1,0 +1,41 @@
+{
+    "name": "titusone/z",
+    "description": "SDK oficial do Z·TitusOne (API de WhatsApp compatível com a Z-API) para PHP.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["whatsapp", "whatsapp-api", "z-api", "ztitusone", "titusone", "webhook", "sdk"],
+    "homepage": "https://z.titusone.pt/docs",
+    "authors": [
+        {
+            "name": "TitusOne",
+            "email": "support@titusone.pt",
+            "homepage": "https://z.titusone.pt"
+        }
+    ],
+    "support": {
+        "email": "support@titusone.pt",
+        "docs": "https://z.titusone.pt/docs"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "TitusOne\\Z\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TitusOne\\Z\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "archive": {
+        "exclude": ["/tests", "/.gitignore"]
+    },
+    "minimum-stability": "stable"
+}
